@@ -1,7 +1,7 @@
 import { createServer } from 'node:http';
 
-import { createApp } from './app.js';
-import { ENV } from './config/env.js';
+import { createApp } from './app';
+import { ENV } from './config/env';
 
 const app = createApp();
 const server = createServer(app);

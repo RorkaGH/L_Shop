@@ -2,12 +2,11 @@ import express from 'express';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
 
-import { ENV } from './config/env.js';
-import { authRouter } from './routes/auth.routes.js';
-import { productsRouter } from './routes/products.routes.js';
-import { basketRouter } from './routes/basket.routes.js';
-import { deliveryRouter } from './routes/delivery.routes.js';
-import { errorMiddleware } from './middlewares/error.middleware.js';
+import { authRouter } from './routes/auth.routes';
+import { basketRouter } from './routes/basket.routes';
+import { deliveryRouter } from './routes/delivery.routes';
+import { errorMiddleware } from './middlewares/error.middleware';
+import { productsRouter } from './routes/products.routes';
 
 export const createApp = () => {
   const app = express();

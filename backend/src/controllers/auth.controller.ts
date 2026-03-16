@@ -1,13 +1,13 @@
 import type { Request, Response } from 'express';
 
-import { ENV } from '../config/env.js';
-import { createSession } from '../services/session.service.js';
+import { ENV } from '../config/env';
+import { createSession } from '../services/session.service';
 import {
   registerUser,
   validateUserCredentials,
   type LoginPayload,
   type RegisterPayload,
-} from '../services/auth.service.js';
+} from '../services/auth.service';
 
 export async function registerHandler(req: Request, res: Response): Promise<void> {
   const body = req.body as RegisterPayload;

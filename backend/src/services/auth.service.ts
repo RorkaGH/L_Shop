@@ -1,12 +1,12 @@
-import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
 
-import { ENV } from '../config/env.js';
-import type { User } from '../types/user.js';
-import { generateId } from '../utils/id.js';
-import { hashPassword, verifyPassword } from '../utils/hash.js';
-import { readJsonFile, writeJsonFile } from '../utils/fileDb.js';
+import { ENV } from '../config/env';
+import type { User } from '../types/user';
+import { readJsonFile, writeJsonFile } from '../utils/fileDb';
+import { hashPassword, verifyPassword } from '../utils/hash';
+import { generateId } from '../utils/id';
 
-const usersPath = fileURLToPath(new URL('users.json', ENV.DATA_DIR));
+const usersPath = join(ENV.DATA_DIR, 'users.json');
 
 async function getAllUsers(): Promise<User[]> {
   return readJsonFile<User[]>(usersPath, []);

@@ -1,12 +1,11 @@
-import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
-import { ENV } from '../config/env.js';
-import type { Session, SessionId } from '../types/session.js';
-import { generateId } from '../utils/id.js';
-import { readJsonFile, writeJsonFile } from '../utils/fileDb.js';
+import { ENV } from '../config/env';
+import type { Session, SessionId } from '../types/session';
+import { readJsonFile, writeJsonFile } from '../utils/fileDb';
+import { generateId } from '../utils/id';
 
-const sessionsPath = fileURLToPath(new URL('sessions.json', ENV.DATA_DIR));
+const sessionsPath = join(ENV.DATA_DIR, 'sessions.json');
 
 async function getAllSessions(): Promise<Session[]> {
   return readJsonFile<Session[]>(sessionsPath, []);

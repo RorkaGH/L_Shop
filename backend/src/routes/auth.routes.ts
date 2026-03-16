@@ -1,6 +1,6 @@
 import { Router } from 'express';
 
-import { loginHandler, registerHandler } from '../controllers/auth.controller.js';
+import { loginHandler, registerHandler } from '../controllers/auth.controller';
 
 export const authRouter = Router();
 

@@ -1,7 +1,7 @@
 import type { NextFunction, Request, Response } from 'express';
 
-import { ENV } from '../config/env.js';
-import { getSessionById } from '../services/session.service.js';
+import { ENV } from '../config/env';
+import { getSessionById } from '../services/session.service';
 
 export interface AuthenticatedRequest extends Request {
   userId?: string;
