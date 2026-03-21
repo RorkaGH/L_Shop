@@ -1,0 +1,98 @@
+[
+  {
+    "id": "prod-001",
+    "title": "Смартфон Samsung Galaxy A54",
+    "description": "Смартфон с экраном 6.4 дюйма, 128 ГБ памяти, камера 50 Мп",
+    "price": 24990,
+    "category": "Электроника",
+    "available": true
+  },
+  {
+    "id": "prod-002",
+    "title": "Ноутбук ASUS VivoBook 15",
+    "description": "Ноутбук 15.6 дюйма, Intel Core i5, 8 ГБ RAM, 256 ГБ SSD",
+    "price": 45990,
+    "category": "Электроника",
+    "available": true
+  },
+  {
+    "id": "prod-003",
+    "title": "Наушники Sony WH-1000XM5",
+    "description": "Беспроводные наушники с шумоподавлением, 30 часов работы",
+    "price": 29990,
+    "category": "Электроника",
+    "available": true
+  },
+  {
+    "id": "prod-004",
+    "title": "Книга «Чистый код» Роберт Мартин",
+    "description": "Руководство по написанию читаемого и поддерживаемого кода",
+    "price": 1290,
+    "category": "Книги",
+    "available": true
+  },
+  {
+    "id": "prod-005",
+    "title": "JavaScript: The Good Parts",
+    "description": "Классическая книга Дугласа Крокфорда о JavaScript",
+    "price": 1890,
+    "category": "Книги",
+    "available": true
+  },
+  {
+    "id": "prod-006",
+    "title": "Куртка зимняя мужская",
+    "description": "Тёплая зимняя куртка на пуху, размеры S–XL",
+    "price": 7990,
+    "category": "Одежда",
+    "available": true
+  },
+  {
+    "id": "prod-007",
+    "title": "Кроссовки Nike Air Max",
+    "description": "Беговые кроссовки, амортизация Air, размеры 38–45",
+    "price": 8990,
+    "category": "Обувь",
+    "available": true
+  },
+  {
+    "id": "prod-008",
+    "title": "Часы Apple Watch SE",
+    "description": "Умные часы с пульсометром и GPS, 40 мм",
+    "price": 19990,
+    "category": "Электроника",
+    "available": false
+  },
+  {
+    "id": "prod-009",
+    "title": "Кофе в зёрнах Lavazza",
+    "description": "1 кг, 100% арабика, средняя обжарка",
+    "price": 1590,
+    "category": "Продукты",
+    "available": true
+  },
+  {
+    "id": "prod-010",
+    "title": "Рюкзак городской",
+    "description": "Рюкзак 25 л, водонепроницаемая ткань, отделение для ноутбука",
+    "price": 3490,
+    "category": "Аксессуары",
+    "available": true
+  },
+  {
+    "id": "prod-011",
+    "title": "Мышка Logitech MX Master 3",
+    "description": "Беспроводная мышь для дизайнеров, 70 дней работы",
+    "price": 8990,
+    "category": "Электроника",
+    "available": true
+  },
+  {
+    "id": "prod-012",
+    "title": "Футболка базовая",
+    "description": "Хлопок 100%, чёрная, размеры S–XXL",
+    "price": 990,
+    "category": "Одежда",
+    "available": true
+  }
+]

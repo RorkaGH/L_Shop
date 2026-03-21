@@ -1,0 +1,16 @@
+[
+  {
+    "userId": "aa178766-2723-4cab-b17d-5be882e52ac1",
+    "items": [
+      {
+        "productId": "prod-002",
+        "quantity": 8
+      },
+      {
+        "productId": "prod-003",
+        "quantity": 1
+      }
+    ],
+    "updatedAt": "2026-03-20T14:25:09.127Z"
+  }
+]
